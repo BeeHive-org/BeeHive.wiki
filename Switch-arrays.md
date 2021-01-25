@@ -9,7 +9,7 @@ A 4 switch array is a simple follower meaning that if a respective pin is HIGH, 
 An 8 switch array behaves exactly like a 74HC595 shift register but transistor switches allow bigger currents to flow through given loads
 
 ### Safety
-Do not connect or disconnect connectors while the power is ON. All adjustments should be done ONLY when power is OFF.
+Do not connect or disconnect connectors while the power is ON. All adjustments must be done ONLY when power is OFF.
 
 ### 3D models
 
