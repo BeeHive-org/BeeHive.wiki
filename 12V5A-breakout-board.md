@@ -7,7 +7,7 @@ an LED power indicator and 9 connectors. It is important to understand that each
 
 ### Safety
 
-Do not connect or disconnect connectors while power is ON. All adjustments should be done ONLY when power is OFF.
+Do not connect or disconnect connectors while power is ON. All adjustments must be done ONLY when power is OFF.
 
 ### 3D model
 
