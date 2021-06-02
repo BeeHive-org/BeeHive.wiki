@@ -1,6 +1,12 @@
-Boost converter
 ### Hardware overview
 A boost converter board is based on the classic “step up” schematics, features a 555 IC and has a power indicator. It is powered by 12V5A line and can provide up to 24V1A. 24V1A is being output to two connectors. Can be used to power up solenoids in "Spike and Hold" mode or in pair with any other device that needs 24V.
+### Components
+As mentioned in the schematics, boost converter can be assembled with different components accounting for what you have at your disposal. If you are building boost converter as a discrete module without solenoid control board, you are highly likely to find yourself with a lot of 100nF capacitors and 47 Ohm resistors as they are heavily used in BeeHive. If you are building booster and you are going to build a solenoid control board, you may want to order more 10nF capacitors and 330 Ohm resistors. The values of capacitors and resistors are interrelated and they act as a reference for a frequency that 555 generates. It should be about 100kHz. The reason why this frequency was chosen is that 555 is still stable working with this frequency and components such as inductors and capacitors are much smaller than on lower frequencies.<br>
+<br>References:
+<br>https://www.mikrocontroller.net/attachment/256699/50-555Circuits.pdf
+<br>https://www.electronics-tutorials.ws/waveforms/555_timer.html
+<br>https://learn.adafruit.com/diy-boost-calc/the-calculator
+
 ### Safety
 Do not connect or disconnect connectors while power is ON. All adjustments must be done ONLY when power is OFF.
 ### 3D model
