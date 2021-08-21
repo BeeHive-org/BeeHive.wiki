@@ -1,6 +1,6 @@
 ### Hardware overview
 A main hub or a central board is a heart of BeeHive. This module is built around an ESP32 microcontroller and a number of connectors. The board works from a 12V5A power supply that is connected via a barrel jack. This 12V5A line is then traced to a USB connector and to 5V3A on-board power supply. <br>
-The main hub have in total 13 connectors with 4 pins in each one. These connectors are:
+The main hub has in total 13 connectors with 4 pins in each one. These connectors are:
 * 8 digital general-purpose connectors
 * 3 analog connectors
 * 2 I2C connectors
