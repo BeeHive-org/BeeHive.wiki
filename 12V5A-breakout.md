@@ -1,6 +1,6 @@
 ### Hardware overview
 
-A 12V5A breakout board provides a simple and convenient way of feeding 12V5A to other devices. It consists of a barrel jack connector, 
+[A 12V5A breakout board](https://github.com/BeeHive-org/BeeHive/tree/master/hardware/PCBs/12V5A_breakout) provides a simple and convenient way of feeding 12V5A to other devices. It consists of a barrel jack connector, 
 an LED power indicator and 9 connectors. Each JST connector can safely provide a finite amount of current that is 3A. Therefore, more powerful applications require use of two or more connectors.
 
 ### Warning: for all modules that require more than 3A always use two or more connectors
