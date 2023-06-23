@@ -1,5 +1,5 @@
 ### Hardware overview
-A main hub or a central board is a heart of BeeHive. This module is built around an ESP32 microcontroller and a number of connectors. The board works from a 12V5A power supply that is connected via a barrel jack. This 12V5A line is then traced to a USB connector and to 5V3A on-board power supply. <br>
+[A main hub or a central board](https://github.com/BeeHive-org/BeeHive/tree/master/hardware/PCBs/central_hub) is the heart of BeeHive. This module is built around an ESP32 microcontroller and a number of connectors. The board works from a 12V5A power supply that is connected via a barrel jack. The 12V5A line is then traced to a USB connector and to 5V3A on-board power supply. <br>
 The main hub has in total 16 connectors. These connectors are:
 * 8 digital general-purpose connectors
 * 3 analog connectors
@@ -42,6 +42,6 @@ Table 1 - Pin mapping
 | UART-4 (RX) | IO3  |
  ### Safety
 Do not connect or disconnect connectors while power is ON. All adjustments must be done ONLY when power is OFF. <br>
-Be gentle when working with mechanical connectors such as USB, barrel jack and JST connectors. It is strongly advised to hold them down when connecting or disconnecting cables as otherwise mechanical malfunction may occur and/or a connector may break. 
+Be gentle when working with mechanical connectors such as USB, barrel jack and JST connectors. It is strongly advised to hold them down when connecting or disconnecting cables as otherwise mechanical malfunction may occur and/or the connector may break. 
 ### 3D model
-![Main hub](https://github.com/isobianin/BeeHive/blob/master/hardware/hub_PCB_redesign/beehive_3D.png?raw=true)
+![Main hub](https://github.com/BeeHive-org/BeeHive/blob/master/hardware/PCBs/central_hub/central_hub_3D.png?raw=true)
