@@ -1,5 +1,5 @@
 ### Hardware overview
-Compatible with both DHT11 and DHT22 humidity and temperature sensors. The output is serial data. 
+[This board](https://github.com/BeeHive-org/BeeHive/tree/master/hardware/PCBs/hum_temp_sensor) is compatible with both DHT11 and DHT22 humidity and temperature sensors. The output is serial data. 
 A comprehensive overview of both sensors and their application with ESP32: https://randomnerdtutorials.com/esp32-dht11-dht22-temperature-humidity-sensor-arduino-ide/ 
 
 A comparison table taken from randomnerdtutorials.com (full link above)
@@ -20,7 +20,7 @@ https://github.com/adafruit/DHT-sensor-library - DHT library from Adafruit
 ### Safety
 Do not connect or disconnect connectors while power is ON. All adjustments must be done ONLY when power is OFF.<br>
 Check the temperature sensor before using it in an experiment. <br>
-If temperate readings during an experiment differ slightly from theoretical data, consider stopping the experiment and looking into this issue.<br>
-If temperate readings during an experiment differ highly from theoretical data, consider stopping the experiment straight away and informing your safety officer about the incident.
+If temperature readings during an experiment differ slightly from theoretical data, consider stopping the experiment and looking into this issue.<br>
+If temperature readings during an experiment differ highly from theoretical data, consider stopping the experiment straight away and informing your safety officer about the incident.
 ### 3D model
-![Humidity and temperature sensor](https://github.com/isobianin/BeeHive/blob/master/hardware/hum_temp_sensor/hum_temp_sensor_3d.png?raw=true)
+![Humidity and temperature sensor](https://github.com/BeeHive-org/BeeHive/blob/master/hardware/PCBs/hum_temp_sensor/hum_temp_sensor_3d.png?raw=true)
