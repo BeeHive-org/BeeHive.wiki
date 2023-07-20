@@ -3,4 +3,4 @@
 ### Safety
 Do not connect or disconnect connectors while power is ON. All adjustments must be done ONLY when power is OFF.
 ### 3D model
-![IR sensor](https://github.com/BeeHive-org/BeeHive/blob/master/hardware/PCBs/ir_sensor/ir_sensor_3D.png?raw=true)
+![IR sensor](https://github.com/BeeHive-org/BeeHive/blob/master/hardware/PCBs/ir_sensor/ir_sensor_PCB.PNG?raw=true)
