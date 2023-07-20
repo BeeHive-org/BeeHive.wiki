@@ -1,6 +1,6 @@
 ### Hardware overview
 [A 12/24 boost converter](https://github.com/BeeHive-org/BeeHive/tree/master/hardware/PCBs/12_24_boost_converter) is a board that converts 12V into 24 V.  The input side of the board is indicated by an LED. <br>
-The board can be used to power solenoids that require high voltage, like 24V.
+The board can be used to power solenoids that require high voltage, like 24V. It can be used in conjunction with [the solenoid control board](https://github.com/BeeHive-org/BeeHive/tree/master/hardware/PCBs/spike_n_hold)
   
 
  ### Safety
